@@ -160,4 +160,4 @@ JMeter Certification
 
 📍 Location: Johannesburg West, South Africa
 🔗 LinkedIn: https://www.linkedin.com/in/mpho-koloti-1233599/
-🔗 GitHub: Add your GitHub profile link
+🔗 GitHub: https://github.com/MphoKoloti-QA
